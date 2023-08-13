@@ -1,3 +1,3 @@
 # Aufbau der Station
 
-![Wetterstation Schema](docs/images/station.png)
+![Wetterstation Schema](/einsjason/wetterstation-schoenborn/raw/main/docs/images/station.png)
